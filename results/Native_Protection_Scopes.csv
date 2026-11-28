@@ -1,0 +1,10 @@
+NativeScope
+PMSM_FOC_Protection_Bench/Scope - DC link voltage
+PMSM_FOC_Protection_Bench/Scope - DC power and charger acceptance
+PMSM_FOC_Protection_Bench/Scope - Prescribed shaft speed
+PMSM_FOC_Protection_Bench/Scope - Protection mode and fault
+PMSM_FOC_Protection_Bench/Scope - Raw measured phase peak
+PMSM_FOC_Protection_Bench/Scope - Requested and delivered torque
+PMSM_FOC_Protection_Bench/Scope - Synchronization voltage
+PMSM_FOC_Protection_Bench/Scope - d-axis current
+PMSM_FOC_Protection_Bench/Scope - q-axis current

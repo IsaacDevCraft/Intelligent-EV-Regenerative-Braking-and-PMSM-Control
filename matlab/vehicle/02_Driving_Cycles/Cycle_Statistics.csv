@@ -1,0 +1,6 @@
+cycle,source,samples,start_time_s,end_time_s,duration_s,distance_km_trapezoidal,max_speed_kmh
+UDDS (standalone urban schedule),US EPA ud dscol.txt; mph converted to km/h,1370,0.0,1369.0,1369.0,11.990238656,91.2498048
+FTP-75 dynamometer trace,US EPA ftpcol.txt; mph converted to km/h; excludes 600 s procedural soak,1875,0.0,1874.0,1874.0,17.769437664,91.2498048
+NEDC,US EPA ececol.txt repeated 4x + eudccol.txt; source km/h,1181,0.0,1180.0,1180.0,10.931388888888888,120.0
+WLTC Class 3b,"ADR 79/05 2024 consolidated text, Annex 1 Tables A1/7, A1/9, A1/11, A1/12",1801,0.0,1800.0,1800.0,23.266277777777777,131.3
+HWFET,US EPA hwycol.txt; mph converted to km/h,766,0.0,765.0,765.0,16.506549664,96.3997056

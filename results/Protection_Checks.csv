@@ -1,0 +1,127 @@
+Case,Check,Observed,Maximum,Pass
+Analytical,7000 rpm within startup reserve,0,0,1
+Analytical,9000 rpm outside linear limit with diode risk,0,0,1
+Cold_Reject_Averaged,Reference dq ceiling excess (A),0,1e-06,1
+Cold_Reject_Averaged,Charger cap excess (W),0,1e-06,1
+Cold_Reject_Averaged,Charger accepts while disabled (W),0,1e-09,1
+Cold_Reject_Averaged,DC-link relative residual,4.45505310646977e-13,1e-08,1
+Cold_Reject_Averaged,Inverter relative residual,0,1e-08,1
+Cold_Reject_Averaged,Electrical relative residual,0,1e-08,1
+Cold_Reject_Averaged,Combined relative energy residual,4.4408920985026e-13,1e-08,1
+Cold_Reject_Averaged,Opening current above clearance (A),0,1e-09,1
+Cold_Reject_Averaged,Phase current while physically isolated (A),0,1e-09,1
+Cold_Reject_Averaged,Requests passed through a latched fault (Nm),0,1e-09,1
+Cold_Reject_Averaged,Fault release requires an accepted reset,0,0,1
+Cold_Reject_Switching,Reference dq ceiling excess (A),0,1e-06,1
+Cold_Reject_Switching,Charger cap excess (W),0,1e-06,1
+Cold_Reject_Switching,Charger accepts while disabled (W),0,1e-09,1
+Cold_Reject_Switching,DC-link relative residual,4.45505310646977e-13,1e-08,1
+Cold_Reject_Switching,Inverter relative residual,0,1e-08,1
+Cold_Reject_Switching,Electrical relative residual,0,1e-08,1
+Cold_Reject_Switching,Combined relative energy residual,4.4408920985026e-13,1e-08,1
+Cold_Reject_Switching,Opening current above clearance (A),0,1e-09,1
+Cold_Reject_Switching,Phase current while physically isolated (A),0,1e-09,1
+Cold_Reject_Switching,Requests passed through a latched fault (Nm),0,1e-09,1
+Cold_Reject_Switching,Fault release requires an accepted reset,0,0,1
+Recovery_Averaged,Reference dq ceiling excess (A),0,1e-06,1
+Recovery_Averaged,Charger cap excess (W),0,1e-06,1
+Recovery_Averaged,Charger accepts while disabled (W),0,1e-09,1
+Recovery_Averaged,DC-link relative residual,5.84004631978167e-15,1e-08,1
+Recovery_Averaged,Inverter relative residual,2.10927559201695e-16,1e-08,1
+Recovery_Averaged,Electrical relative residual,1.06004512203907e-16,1e-08,1
+Recovery_Averaged,Combined relative energy residual,5.82178509301757e-15,1e-08,1
+Recovery_Averaged,Opening current above clearance (A),0,1e-09,1
+Recovery_Averaged,Phase current while physically isolated (A),0,1e-09,1
+Recovery_Averaged,Requests passed through a latched fault (Nm),0,1e-09,1
+Recovery_Averaged,Fault release requires an accepted reset,0,0,1
+Recovery_Switching,Reference dq ceiling excess (A),0,1e-06,1
+Recovery_Switching,Charger cap excess (W),0,1e-06,1
+Recovery_Switching,Charger accepts while disabled (W),0,1e-09,1
+Recovery_Switching,DC-link relative residual,5.5249601582799e-15,1e-08,1
+Recovery_Switching,Inverter relative residual,1.75262840916222e-16,1e-08,1
+Recovery_Switching,Electrical relative residual,1.47521369891653e-15,1e-08,1
+Recovery_Switching,Combined relative energy residual,5.70958769498604e-15,1e-08,1
+Recovery_Switching,Opening current above clearance (A),0,1e-09,1
+Recovery_Switching,Phase current while physically isolated (A),0,1e-09,1
+Recovery_Switching,Requests passed through a latched fault (Nm),0,1e-09,1
+Recovery_Switching,Fault release requires an accepted reset,0,0,1
+Charge_Rejection_Switching,Reference dq ceiling excess (A),0,1e-06,1
+Charge_Rejection_Switching,Charger cap excess (W),0,1e-06,1
+Charge_Rejection_Switching,Charger accepts while disabled (W),0,1e-09,1
+Charge_Rejection_Switching,DC-link relative residual,2.1243460060101e-14,1e-08,1
+Charge_Rejection_Switching,Inverter relative residual,1.77170425746639e-16,1e-08,1
+Charge_Rejection_Switching,Electrical relative residual,3.6979835651653e-15,1e-08,1
+Charge_Rejection_Switching,Combined relative energy residual,2.17538110317724e-14,1e-08,1
+Charge_Rejection_Switching,Opening current above clearance (A),0,1e-09,1
+Charge_Rejection_Switching,Phase current while physically isolated (A),0,1e-09,1
+Charge_Rejection_Switching,Requests passed through a latched fault (Nm),0,1e-09,1
+Charge_Rejection_Switching,Fault release requires an accepted reset,0,0,1
+Overvoltage_Chopper_Failed,Reference dq ceiling excess (A),0,1e-06,1
+Overvoltage_Chopper_Failed,Charger cap excess (W),0,1e-06,1
+Overvoltage_Chopper_Failed,Charger accepts while disabled (W),0,1e-09,1
+Overvoltage_Chopper_Failed,DC-link relative residual,3.50389792132775e-14,1e-08,1
+Overvoltage_Chopper_Failed,Inverter relative residual,1.82998154430451e-16,1e-08,1
+Overvoltage_Chopper_Failed,Electrical relative residual,3.883259104712e-15,1e-08,1
+Overvoltage_Chopper_Failed,Combined relative energy residual,3.56025648356923e-14,1e-08,1
+Overvoltage_Chopper_Failed,Opening current above clearance (A),0,1e-09,1
+Overvoltage_Chopper_Failed,Phase current while physically isolated (A),0,1e-09,1
+Overvoltage_Chopper_Failed,Requests passed through a latched fault (Nm),0,1e-09,1
+Overvoltage_Chopper_Failed,Fault release requires an accepted reset,0,0,1
+Phase_Overcurrent_Fault,Reference dq ceiling excess (A),0,1e-06,1
+Phase_Overcurrent_Fault,Charger cap excess (W),0,1e-06,1
+Phase_Overcurrent_Fault,Charger accepts while disabled (W),0,1e-09,1
+Phase_Overcurrent_Fault,DC-link relative residual,1.91713190679675e-14,1e-08,1
+Phase_Overcurrent_Fault,Inverter relative residual,1.62643472326148e-16,1e-08,1
+Phase_Overcurrent_Fault,Electrical relative residual,2.64466626668584e-15,1e-08,1
+Phase_Overcurrent_Fault,Combined relative energy residual,1.87702923147284e-14,1e-08,1
+Phase_Overcurrent_Fault,Opening current above clearance (A),0,1e-09,1
+Phase_Overcurrent_Fault,Phase current while physically isolated (A),0,1e-09,1
+Phase_Overcurrent_Fault,Requests passed through a latched fault (Nm),0,1e-09,1
+Phase_Overcurrent_Fault,Fault release requires an accepted reset,0,0,1
+HighSpeed_Default_Comparator,Reference dq ceiling excess (A),0,1e-06,1
+HighSpeed_Default_Comparator,Charger cap excess (W),0,1e-06,1
+HighSpeed_Default_Comparator,Charger accepts while disabled (W),0,1e-09,1
+HighSpeed_Default_Comparator,DC-link relative residual,3.30697644533657e-14,1e-08,1
+HighSpeed_Default_Comparator,Inverter relative residual,5.48884325352736e-16,1e-08,1
+HighSpeed_Default_Comparator,Electrical relative residual,2.22541462607264e-15,1e-08,1
+HighSpeed_Default_Comparator,Combined relative energy residual,3.31716222974637e-14,1e-08,1
+HighSpeed_Default_Comparator,Opening current above clearance (A),0,1e-09,1
+HighSpeed_Default_Comparator,Phase current while physically isolated (A),0,1e-09,1
+HighSpeed_Default_Comparator,Requests passed through a latched fault (Nm),0,1e-09,1
+HighSpeed_Default_Comparator,Fault release requires an accepted reset,0,0,1
+Cold_Reject_Averaged,9000 rpm command rejected for the entire original-duration case,0,0,1
+Cold_Reject_Averaged,Torque delivered while startup is rejected (Nm),0,1e-09,1
+Cold_Reject_Averaged,PI state while isolated (V),0,1e-09,1
+Cold_Reject_Switching,9000 rpm command rejected for the entire original-duration case,0,0,1
+Cold_Reject_Switching,Torque delivered while startup is rejected (Nm),0,1e-09,1
+Cold_Reject_Switching,PI state while isolated (V),0,1e-09,1
+Recovery_Averaged,Unsafe reset rejected and one safe reconnection after speed reduction,0,0,1
+Recovery_Averaged,Current on reconnection before PWM is applied (A),0,1e-09,1
+Recovery_Averaged,Bumpless PI initializer error (V),0,1e-09,1
+Recovery_Averaged,Actual winding current establishes field weakening during speed ramp,0,0,1
+Recovery_Averaged,Recovered 9000 rpm motoring steady torque error (Nm),0.000112592249919885,2,1
+Recovery_Averaged,Recovered 9000 rpm regen steady torque error (Nm),0.000169679130102907,2,1
+Recovery_Averaged,Reversal draws then returns DC power,0,0,1
+Recovery_Averaged,Recovery stays below phase and DC fault comparators,0,0,1
+Recovery_Averaged,9000 rpm zero charge request settled torque magnitude (Nm),5.01258268989059e-05,2,1
+Recovery_Switching,Unsafe reset rejected and one safe reconnection after speed reduction,0,0,1
+Recovery_Switching,Current on reconnection before PWM is applied (A),0,1e-09,1
+Recovery_Switching,Bumpless PI initializer error (V),0,1e-09,1
+Recovery_Switching,Actual winding current establishes field weakening during speed ramp,0,0,1
+Recovery_Switching,Recovered 9000 rpm motoring steady torque error (Nm),0.0292455570018575,2,1
+Recovery_Switching,Recovered 9000 rpm regen steady torque error (Nm),0.0771767896823334,2,1
+Recovery_Switching,Reversal draws then returns DC power,0,0,1
+Recovery_Switching,Recovery stays below phase and DC fault comparators,0,0,1
+Recovery_Switching,9000 rpm zero charge request settled torque magnitude (Nm),0.109976699760442,2,1
+Charge_Rejection_Switching,Charge rejected amid a generating transient,0,0,1
+Charge_Rejection_Switching,Chopper dissipates rejected energy and avoids overvoltage latch,0,0,1
+Charge_Rejection_Switching,Chopper switches on then off through hysteresis,0,0,1
+Overvoltage_Chopper_Failed,Failed chopper causes detectable bus overvoltage and a latched fault,0,0,1
+Overvoltage_Chopper_Failed,Overvoltage rundown ends in electrical isolation,0,0,1
+Overvoltage_Chopper_Failed,Reset is rejected while the bus is above the reset limit,0,0,1
+Phase_Overcurrent_Fault,Raw phase magnitude trips the injected comparator,0,0,1
+Phase_Overcurrent_Fault,First overcurrent trip inhibits torque by next control interval,0,0,1
+Phase_Overcurrent_Fault,Overcurrent runs down and isolates before a safe reset,0,0,1
+Phase_Overcurrent_Fault,Regeneration succeeds after explicit overcurrent reset,0,0,1
+HighSpeed_Default_Comparator,Default phase comparator catches actual high-speed switching current,0,0,1
+HighSpeed_Default_Comparator,External speed reduction permits latched high-speed fault isolation,0,0,1

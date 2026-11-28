@@ -1,0 +1,119 @@
+Check,Observed,UpperLimit,Pass,Units
+Step_Averaged electrical residual,2.37152746492749e-15,1e-08,1,fraction
+Step_Averaged inverter residual,1.52319983924825e-15,1e-08,1,fraction
+Step_Averaged mechanical residual,4.6748579442645e-17,1e-08,1,fraction
+Step_Averaged whole-system residual,2.36748369454335e-15,1e-08,1,fraction
+Step_Averaged current reference excess,0,1e-06,1,A peak
+Step_Averaged duty excess,0,1e-12,1,fraction
+Step_Averaged requested voltage excess,0,1e-09,1,V peak
+Step_Switching electrical residual,9.40545511310279e-14,1e-08,1,fraction
+Step_Switching inverter residual,1.39191260763931e-15,1e-08,1,fraction
+Step_Switching mechanical residual,4.65891276751077e-17,1e-08,1,fraction
+Step_Switching whole-system residual,9.4087237739388e-14,1e-08,1,fraction
+Step_Switching current reference excess,0,1e-06,1,A peak
+Step_Switching duty excess,0,1e-12,1,fraction
+Step_Switching requested voltage excess,0,1e-09,1,V peak
+FieldWeakening_Averaged electrical residual,3.68025726679223e-16,1e-08,1,fraction
+FieldWeakening_Averaged inverter residual,3.18684013933905e-16,1e-08,1,fraction
+FieldWeakening_Averaged mechanical residual,5.94975988674735e-17,1e-08,1,fraction
+FieldWeakening_Averaged whole-system residual,3.8660780200269e-16,1e-08,1,fraction
+FieldWeakening_Averaged current reference excess,0,1e-06,1,A peak
+FieldWeakening_Averaged duty excess,0,1e-12,1,fraction
+FieldWeakening_Averaged requested voltage excess,0,1e-09,1,V peak
+FieldWeakening_Switching electrical residual,2.88290099852313e-15,1e-08,1,fraction
+FieldWeakening_Switching inverter residual,2.41474902232513e-16,1e-08,1,fraction
+FieldWeakening_Switching mechanical residual,5.90312977191781e-17,1e-08,1,fraction
+FieldWeakening_Switching whole-system residual,2.93266484414139e-15,1e-08,1,fraction
+FieldWeakening_Switching current reference excess,0,1e-06,1,A peak
+FieldWeakening_Switching duty excess,0,1e-12,1,fraction
+FieldWeakening_Switching requested voltage excess,0,1e-09,1,V peak
+ChargeCap_Averaged electrical residual,6.42712640744332e-16,1e-08,1,fraction
+ChargeCap_Averaged inverter residual,5.90191296815156e-16,1e-08,1,fraction
+ChargeCap_Averaged mechanical residual,3.91074053676068e-19,1e-08,1,fraction
+ChargeCap_Averaged whole-system residual,6.38730586213113e-16,1e-08,1,fraction
+ChargeCap_Averaged current reference excess,0,1e-06,1,A peak
+ChargeCap_Averaged duty excess,0,1e-12,1,fraction
+ChargeCap_Averaged requested voltage excess,0,1e-09,1,V peak
+ChargeBlock_Averaged electrical residual,6.88743046628044e-27,1e-08,1,fraction
+ChargeBlock_Averaged inverter residual,6.70579493981882e-27,1e-08,1,fraction
+ChargeBlock_Averaged mechanical residual,0,1e-08,1,fraction
+ChargeBlock_Averaged whole-system residual,0,1e-08,1,fraction
+ChargeBlock_Averaged current reference excess,0,1e-06,1,A peak
+ChargeBlock_Averaged duty excess,0,1e-12,1,fraction
+ChargeBlock_Averaged requested voltage excess,0,1e-09,1,V peak
+Rotor_Averaged electrical residual,1.3369468342359e-15,1e-08,1,fraction
+Rotor_Averaged inverter residual,9.90856281376143e-16,1e-08,1,fraction
+Rotor_Averaged mechanical residual,1.79505470805137e-14,1e-08,1,fraction
+Rotor_Averaged whole-system residual,1.80963404684976e-14,1e-08,1,fraction
+Rotor_Averaged current reference excess,0,1e-06,1,A peak
+Rotor_Averaged duty excess,0,1e-12,1,fraction
+Rotor_Averaged requested voltage excess,0,1e-09,1,V peak
+Step_SwitchingRefined electrical residual,7.64256926129259e-14,1e-08,1,fraction
+Step_SwitchingRefined inverter residual,1.36469637072787e-15,1e-08,1,fraction
+Step_SwitchingRefined mechanical residual,4.66436053025468e-17,1e-08,1,fraction
+Step_SwitchingRefined whole-system residual,7.64602434658199e-14,1e-08,1,fraction
+Step_SwitchingRefined current reference excess,0,1e-06,1,A peak
+Step_SwitchingRefined duty excess,0,1e-12,1,fraction
+Step_SwitchingRefined requested voltage excess,0,1e-09,1,V peak
+FieldWeakening_Cold_Averaged electrical residual,3.49495622202889e-16,1e-08,1,fraction
+FieldWeakening_Cold_Averaged inverter residual,2.46913408510093e-16,1e-08,1,fraction
+FieldWeakening_Cold_Averaged mechanical residual,8.55053535050169e-17,1e-08,1,fraction
+FieldWeakening_Cold_Averaged whole-system residual,3.45966851474278e-16,1e-08,1,fraction
+FieldWeakening_Cold_Averaged current reference excess,0,1e-06,1,A peak
+FieldWeakening_Cold_Averaged duty excess,0,1e-12,1,fraction
+FieldWeakening_Cold_Averaged requested voltage excess,0,1e-09,1,V peak
+ChargeCap_Switching electrical residual,5.24604087112937e-15,1e-08,1,fraction
+ChargeCap_Switching inverter residual,5.04672724820775e-16,1e-08,1,fraction
+ChargeCap_Switching mechanical residual,5.33527680191111e-19,1e-08,1,fraction
+ChargeCap_Switching whole-system residual,5.24496834991076e-15,1e-08,1,fraction
+ChargeCap_Switching current reference excess,0,1e-06,1,A peak
+ChargeCap_Switching duty excess,0,1e-12,1,fraction
+ChargeCap_Switching requested voltage excess,0,1e-09,1,V peak
+Step_Averaged direction 1 mean torque error,0.00029220069659767,3,1,Nm
+Step_Averaged direction 1 mean dq error,0.000582802214140306,7.35130734243235,1,A peak
+"Step_Averaged direction 1 efficiency outside [0,1]",0,1e-06,1,fraction
+Step_Averaged direction 1 shaft or DC sign error,0,0,1,flag
+Step_Averaged direction -1 mean torque error,0.000389708707029162,3,1,Nm
+Step_Averaged direction -1 mean dq error,0.000848536301611511,7.35130734243235,1,A peak
+"Step_Averaged direction -1 efficiency outside [0,1]",0,1e-06,1,fraction
+Step_Averaged direction -1 shaft or DC sign error,0,0,1,flag
+Step_Switching direction 1 mean torque error,0.011512946433431,3,1,Nm
+Step_Switching direction 1 mean dq error,0.00254154033688854,7.35130734243235,1,A peak
+"Step_Switching direction 1 efficiency outside [0,1]",0,1e-06,1,fraction
+Step_Switching direction 1 shaft or DC sign error,0,0,1,flag
+Step_Switching direction -1 mean torque error,0.00866789614925054,3,1,Nm
+Step_Switching direction -1 mean dq error,0.00383038872683939,7.35130734243235,1,A peak
+"Step_Switching direction -1 efficiency outside [0,1]",0,1e-06,1,fraction
+Step_Switching direction -1 shaft or DC sign error,0,0,1,flag
+FieldWeakening_Averaged direction 1 mean torque error,0.00423612061774586,2.75981158018112,1,Nm
+FieldWeakening_Averaged direction 1 mean dq error,0.0312133271267751,10.8285440774033,1,A peak
+"FieldWeakening_Averaged direction 1 efficiency outside [0,1]",0,1e-06,1,fraction
+FieldWeakening_Averaged direction 1 shaft or DC sign error,0,0,1,flag
+FieldWeakening_Averaged direction -1 mean torque error,0.000279995925648014,2.82621636986732,1,Nm
+FieldWeakening_Averaged direction -1 mean dq error,0.000482059625534685,10.8285441381182,1,A peak
+"FieldWeakening_Averaged direction -1 efficiency outside [0,1]",0,1e-06,1,fraction
+FieldWeakening_Averaged direction -1 shaft or DC sign error,0,0,1,flag
+FieldWeakening_Switching direction 1 mean torque error,0.801026724119368,2.75981158018112,1,Nm
+FieldWeakening_Switching direction 1 mean dq error,1.24683043270425,10.8285440774033,1,A peak
+"FieldWeakening_Switching direction 1 efficiency outside [0,1]",0,1e-06,1,fraction
+FieldWeakening_Switching direction 1 shaft or DC sign error,0,0,1,flag
+FieldWeakening_Switching direction -1 mean torque error,0.133649800069563,2.82621636986732,1,Nm
+FieldWeakening_Switching direction -1 mean dq error,0.668688037567341,10.8285441381182,1,A peak
+"FieldWeakening_Switching direction -1 efficiency outside [0,1]",0,1e-06,1,fraction
+FieldWeakening_Switching direction -1 shaft or DC sign error,0,0,1,flag
+FieldWeakening_Cold_Averaged direction 1 mean torque error,229.417151750384,2.75981158018112,0,Nm
+FieldWeakening_Cold_Averaged direction 1 mean dq error,382.73779850893,10.8285440774033,0,A peak
+FieldWeakening_Cold_Averaged direction 1 shaft or DC sign error,1,0,0,flag
+FieldWeakening_Cold_Averaged direction -1 mean torque error,117.695750317524,2.82621636986732,0,Nm
+FieldWeakening_Cold_Averaged direction -1 mean dq error,321.798726648203,10.8285441381182,0,A peak
+"FieldWeakening_Cold_Averaged direction -1 efficiency outside [0,1]",0,1e-06,1,fraction
+FieldWeakening_Cold_Averaged direction -1 shaft or DC sign error,0,0,1,flag
+Charge cap period excess,0,1e-06,1,W
+Charge cap switching period excess,0,1e-06,1,W
+Charge block period excess,1.74436253017831e-10,1e-06,1,W
+Charge cap activates command limit,0,0,1,flag
+Free rotor accelerates under positive net torque,0,0,1,flag
+350 V high-speed reference derates command,0,0,1,flag
+Averaged and switching nominal mean torque delta,0.0112207457368498,1.5,1,Nm
+Switching refinement total DC energy delta,2.55257186418681e-06,0.01,1,fraction
+DOE measured inverter output power max relative error,3.46165885407242,5,1,percent

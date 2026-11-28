@@ -1,0 +1,3 @@
+BaselineCase,PeakPhase_A,PeakDQVector_A,PeakMixedLog_A,ReferenceCeiling_A,ReconstructionMaxError_A
+FieldWeakening_Cold_Averaged,892.942572271863,894.45611853246,894.45611853246,216.570889078686,0
+FieldWeakening_Switching,261.808928334127,269.092343366484,261.808928334127,216.570889078686,0

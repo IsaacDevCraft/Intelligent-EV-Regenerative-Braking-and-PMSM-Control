@@ -1,0 +1,9 @@
+Scenario,PopulatedCharts,Pass
+Cold_Reject_Averaged,6,1
+Cold_Reject_Switching,6,1
+Recovery_Averaged,6,1
+Recovery_Switching,6,1
+Charge_Rejection_Switching,6,1
+Overvoltage_Chopper_Failed,6,1
+Phase_Overcurrent_Fault,6,1
+HighSpeed_Default_Comparator,6,1

@@ -1,0 +1,9 @@
+Case,Inverter,Intervals,Channels,MaxAbsoluteDifference,MaxScaledDifference,MaxTimeDisagreement_s,Pass
+Cold_Reject_Averaged,averaged,1000,77,0,0,1.10182045778839e-17,1
+Cold_Reject_Switching,switching,1000,77,0,0,1.10182045778839e-17,1
+Recovery_Averaged,averaged,6500,77,0,0,1.00004097884632e-16,1
+Recovery_Switching,switching,6500,77,0,0,1.00004097884632e-16,1
+Charge_Rejection_Switching,switching,2500,77,0,0,1.6737371037745e-17,1
+Overvoltage_Chopper_Failed,switching,2500,77,0,0,1.6737371037745e-17,1
+Phase_Overcurrent_Fault,switching,2500,77,0,0,1.6737371037745e-17,1
+HighSpeed_Default_Comparator,switching,7450,77,0,0,1.00004097884632e-16,1

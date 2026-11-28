@@ -1,0 +1,6 @@
+function packed = FOC_PackProtectedState(S)
+%FOC_PACKPROTECTEDSTATE Numeric discrete state for a Level-2 model block.
+packed = [S.plant(:);S.integral(:);S.meanBias(:);S.previousRef(:); ...
+    S.mode;S.faultCode;S.syncInhibit;S.chopperOn;S.lastReset; ...
+    S.conditionAge_s;S.busEnergy_J;S.referenceKey(:);S.targetRef(:);S.targetFeasible];
+end

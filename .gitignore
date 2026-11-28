@@ -1,0 +1,10 @@
+slprj/
+*.slxc
+*.asv
+*.autosave
+*.log
+*.mat
+.DS_Store
+__pycache__/
+.env
+*.zip
